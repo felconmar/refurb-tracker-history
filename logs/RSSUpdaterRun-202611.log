@@ -2791,3 +2791,10 @@ Country: pl, product: ipad --> new items: 1
 Country: uk, product: macbookair --> new items: 1
 Country: us, product: macbookpro --> new items: 1
 ------------------------------------------------------------
+Date: 2026/11/30 04:58:50
+Country: au, product: macbookair --> new items: 18
+Country: jp, product: ipad --> new items: 1
+Country: nz, product: macbookair --> new items: 18
+Country: tw, product: macbookpro --> new items: 7
+Country: tw, product: macbookair --> new items: 12
+------------------------------------------------------------
