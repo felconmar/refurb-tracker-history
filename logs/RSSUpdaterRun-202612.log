@@ -1661,3 +1661,17 @@ Country: at, product: macbookpro --> new items: 1
 Country: cx, product: macbookpro --> new items: 1
 Country: ch, product: macbookpro --> new items: 1
 ------------------------------------------------------------
+Date: 2026/12/20 22:00:03
+Country: bx, product: ipad --> new items: 1
+Country: be, product: ipad --> new items: 1
+Country: de, product: ipad --> new items: 1
+Country: de, product: macbookair --> new items: 3
+Country: es, product: ipad --> new items: 1
+Country: fr, product: macbookair --> new items: 1
+Country: it, product: ipad --> new items: 1
+Country: nl, product: ipad --> new items: 1
+Country: at, product: ipad --> new items: 1
+Country: at, product: macbookair --> new items: 3
+Country: cx, product: ipad --> new items: 1
+Country: ch, product: ipad --> new items: 1
+------------------------------------------------------------
