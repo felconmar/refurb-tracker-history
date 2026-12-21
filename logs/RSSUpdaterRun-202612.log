@@ -1686,3 +1686,19 @@ Country: at, product: iphone --> new items: 1
 Country: at, product: macbookpro --> new items: 1
 Country: at, product: macbookair --> new items: 1
 ------------------------------------------------------------
+Date: 2026/12/21 06:41:44
+Country: au, product: macbookpro --> new items: 12
+Country: au, product: macbookair --> new items: 11
+Country: bx, product: iphone --> new items: 1
+Country: be, product: iphone --> new items: 1
+Country: cn, product: mini --> new items: 1
+Country: de, product: iphone --> new items: 1
+Country: de, product: macbookair --> new items: 1
+Country: es, product: macbookair --> new items: 1
+Country: hk, product: macbookpro --> new items: 6
+Country: nl, product: iphone --> new items: 1
+Country: nz, product: macbookpro --> new items: 12
+Country: nz, product: macbookair --> new items: 11
+Country: at, product: iphone --> new items: 1
+Country: at, product: macbookair --> new items: 1
+------------------------------------------------------------
