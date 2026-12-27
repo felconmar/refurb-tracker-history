@@ -2257,3 +2257,26 @@ Country: at, product: ipad --> new items: 1
 Country: cx, product: ipad --> new items: 1
 Country: ch, product: ipad --> new items: 1
 ------------------------------------------------------------
+Date: 2026/12/27 09:37:40
+Country: bx, product: ipad --> new items: 1
+Country: bx, product: acc --> new items: 1
+Country: be, product: acc --> new items: 1
+Country: de, product: macbookpro --> new items: 1
+Country: de, product: acc --> new items: 1
+Country: es, product: acc --> new items: 1
+Country: ie, product: ipad --> new items: 1
+Country: it, product: acc --> new items: 1
+Country: jp, product: ipad --> new items: 3
+Country: jp, product: iphone --> new items: 3
+Country: jp, product: macbookpro --> new items: 4
+Country: jp, product: macbookair --> new items: 53
+Country: jp, product: atv --> new items: 1
+Country: nl, product: ipad --> new items: 1
+Country: nl, product: acc --> new items: 1
+Country: at, product: ipad --> new items: 1
+Country: at, product: macbookpro --> new items: 2
+Country: at, product: acc --> new items: 1
+Country: pl, product: acc --> new items: 1
+Country: cx, product: acc --> new items: 1
+Country: ch, product: acc --> new items: 1
+------------------------------------------------------------
