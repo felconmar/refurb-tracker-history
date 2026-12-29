@@ -2438,3 +2438,22 @@ Country: cx, product: ipad --> new items: 1
 Country: ch, product: ipad --> new items: 1
 Country: uk, product: ipad --> new items: 1
 ------------------------------------------------------------
+Date: 2026/12/29 10:13:14
+Country: bx, product: iphone --> new items: 1
+Country: be, product: iphone --> new items: 1
+Country: cn, product: ipad --> new items: 1
+Country: cn, product: mini --> new items: 1
+Country: de, product: iphone --> new items: 1
+Country: de, product: imac --> new items: 1
+Country: de, product: macbookair --> new items: 2
+Country: ie, product: macbookair --> new items: 1
+Country: it, product: macbookair --> new items: 1
+Country: nl, product: iphone --> new items: 1
+Country: at, product: iphone --> new items: 1
+Country: at, product: imac --> new items: 1
+Country: at, product: macbookair --> new items: 2
+Country: sg, product: imac --> new items: 14
+Country: kr, product: macbookpro --> new items: 19
+Country: kr, product: macbookair --> new items: 19
+Country: uk, product: macbookair --> new items: 1
+------------------------------------------------------------
